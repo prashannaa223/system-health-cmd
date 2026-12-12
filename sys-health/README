@@ -1,0 +1,4 @@
+this is syshealth a cmd for windows powershell to check your system health.
+used language are ps1 cmd.
+Only time AI is used is to fix the BATT Bar.
+to run after installing type "syshealh"
