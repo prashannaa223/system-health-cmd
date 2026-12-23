@@ -22,8 +22,10 @@ irm https://raw.githubusercontent.com/prashannaa223/system-health-cmd/main/insta
 
 This downloads the files to `%LOCALAPPDATA%\syshealth` and adds that folder to your user PATH. You can read [install.ps1](install.ps1) first.
 
+
  Use
 
 Open a new terminal and type:
+syshealth
 
 ```
