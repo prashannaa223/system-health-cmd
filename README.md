@@ -25,7 +25,7 @@ This downloads the files to `%LOCALAPPDATA%\syshealth` and adds that folder to y
 
  Use
 
-Open a new terminal and type:
-syshealth
+Open a new terminal and type: 
+'''syshealth'''
 
 ```
